@@ -15,9 +15,9 @@ A Full Stack Software Engineer specializing in modern web development, with a gr
 
 ### Let’s Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/hussainjameel/)
-- 🛠️ [Portfolio](https://hussainjameel.dev/)
-- 📬 [contact](mailto:contact@hussainjameel.dev)
+- [LinkedIn](https://www.linkedin.com/in/hussainjameel/)
+- [Portfolio](https://hussainjameel.dev/)
+- [contact](mailto:contact@hussainjameel.dev)
 
 ---
 
